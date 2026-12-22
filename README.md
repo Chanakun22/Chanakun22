@@ -30,7 +30,7 @@ Native Windows tools and embedded IoT systems — low overhead, local-first, zer
       <strong><a href="https://github.com/Chanakun22/AquaponicPJ">AquaponicPJ</a></strong><br />
       <sub><code>C++</code> · <code>ESP32-S3</code> · <code>Raspberry Pi</code> · <code>MQTT</code></sub>
       <p>Dual-node aquaponics monitoring &amp; automation with staged TDS dosing, OTA updates, and a local web dashboard.</p>
-      <a href="https://github.com/Chanakun22/AquaponicPJ/blob/main/PRODUCTION.md">Production doc</a> · <a href="https://github.com/Chanakun22/AquaponicPJ/blob/main/WATER_SYSTEM_FLOW_TH.md">Flow diagram</a>
+      <a href="https://github.com/Chanakun22/AquaponicPJ/blob/main/docs/PRODUCTION.md">Production doc</a> · <a href="https://github.com/Chanakun22/AquaponicPJ/blob/main/docs/WATER_SYSTEM_FLOW_TH.md">Flow diagram</a>
     </td>
   </tr>
 </table>
